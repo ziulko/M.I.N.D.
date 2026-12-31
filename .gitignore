@@ -1,33 +1,77 @@
-# Kompilowane pliki binarne
-*.o
-*.out
-*.exe
-*.a
-*.so
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc
+*.local
+*.local.*
+credentials.json
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.aws/
+.codex/
+.secrets/
 
-# Plik wykonywalny programu
-mind
-
-# Pliki tymczasowe i logi
+# Local runs and raw exports
+/captures/
+/.local/
+/*.csv
+/*.svg
+/*.html
+/*-console.txt
+/*-console-*.txt
+/console-*.txt
+/console.txt
+/*-console.png
+/*-console-*.png
+/console-*.png
+/console.png
 *.log
 *.tmp
 *.bak
 *.swp
+*.dmp
 
-# Katalogi tymczasowe (np. CMake lub Make)
+# CMake and compiler outputs
 build/
+build-*/
+/out/
 cmake-build-*/
 CMakeFiles/
 CMakeCache.txt
+CMakeUserPresets.json
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
 Makefile
 compile_commands.json
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.pdb
+*.ilk
+*.dSYM/
+mind
+M_I_N_D_
+heat_benchmark
+heat_solver_test
+transient_heat_test
 
-# Visual Studio Code
+# Editors and operating systems
 .vscode/
-
-# CLion i inne IDE
+.vs/
 .idea/
-
-# System plików macOS i inne
 .DS_Store
 Thumbs.db

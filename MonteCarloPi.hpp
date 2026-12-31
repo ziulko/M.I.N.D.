@@ -8,6 +8,7 @@
 #include <iostream>
 #include <iomanip>
 #include <cmath>
+#include <numbers>
 
 class MonteCarloPi : public ComputationModule {
 public:
@@ -47,7 +48,7 @@ public:
 
                     if (local_total % 100000 == 0) {
                         double current_pi = 4.0 * (double)(inside_circle + local_inside) / (total_points + local_total);
-                        if (std::fabs(current_pi - M_PI) < std::pow(10, -current_precision)) {
+                        if (std::fabs(current_pi - std::numbers::pi) < std::pow(10, -current_precision)) {
                             done = true;
                             break;
                         }

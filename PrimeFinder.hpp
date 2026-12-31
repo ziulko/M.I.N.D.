@@ -49,14 +49,14 @@ public:
             if (is_prime[i]) primes.push_back(i);
         }
 
-        std::cout << "\nZnaleziono " << primes.size() << " liczb pierwszych <= " << max_number << ".\n";
+        std::cout << "\nPrime count up to " << max_number << ": " << primes.size() << '\n';
         if (full_output) {
             for (size_t i = 0; i < primes.size(); ++i) {
                 std::cout << primes[i] << " ";
                 if ((i + 1) % 20 == 0) std::cout << "\n";
             }
         } else {
-            std::cout << "Ostatnie 10: ";
+            std::cout << "Last 10: ";
             for (int i = std::max(0, (int)primes.size() - 10); i < primes.size(); ++i) {
                 std::cout << primes[i] << " ";
             }
